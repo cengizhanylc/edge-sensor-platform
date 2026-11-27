@@ -1,0 +1,16 @@
+
+[Unit]
+Description=Edge Sensor Platform Collector
+After=network.target sensor-api.service
+Wants=sensor-api.service
+
+[Service]
+Type=simple
+User=cengizhan
+WorkingDirectory=/home/cengizhan/projects/edge-sensor-platform
+ExecStart=/home/cengizhan/projects/edge-sensor-platform/collector/collector.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

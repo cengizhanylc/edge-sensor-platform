@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 
 # Hata ve değişken kontrolü
