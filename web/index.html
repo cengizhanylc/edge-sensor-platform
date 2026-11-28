@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pi5 Ortam İzleme</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="chart.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Pi5 Ortam İzleme Paneli</h1>
+      <span id="last-update">Son güncelleme: --</span>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <span class="label">Anlık Sıcaklık</span>
+        <strong id="temp-val">-- °C</strong>
+      </div>
+      <div class="card">
+        <span class="label">Anlık Nem</span>
+        <strong id="hum-val">-- %</strong>
+      </div>
+      <div class="card" id="alarm-card">
+        <span class="label">Durum</span>
+        <strong id="alarm-val">Bekleniyor</strong>
+      </div>
+    </section>
+
+    <section class="chart-box">
+      <h2>Son 100 Ölçüm</h2>
+      <canvas id="sensorChart"></canvas>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Sanal Ortamlar ---
+.venv/
+venv/
+env/
+
+# --- Gizli Ayarlar (Sadece ornek sablon takip edilir) ---
+.env
+.env.*
+!.env.example
+
+# --- Veritabani, Veri & Loglar ---
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# --- macOS & Editor ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+EOF
