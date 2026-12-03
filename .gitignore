@@ -24,6 +24,9 @@ logs/
 *.db-shm
 *.log
 
+*.sqlite
+*.sqlite3
+
 # --- macOS & Editor ---
 .DS_Store
 .AppleDouble

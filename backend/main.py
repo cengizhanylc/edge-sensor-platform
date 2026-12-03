@@ -10,9 +10,7 @@ from pydantic import BaseModel, Field
 import db
 
 TEMP_ALARM_THRESHOLD = 30.0
-STATIC_DIR = Path(__file__).parent / "static"
-
-STATIC_DIR = Path(__file__).parent.parent / "web"
+STATIC_DIR = Path(__file__).resolve().parent.parent / "web"
 
 
 @asynccontextmanager
